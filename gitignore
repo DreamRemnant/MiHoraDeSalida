@@ -1,0 +1,28 @@
+# Archivos generados por Gradle
+.gradle/
+build/
+app/build/
+
+# Ruta local del SDK de Android (cambia según tu equipo)
+local.properties
+
+# Archivos de IDE, aunque no uses Android Studio
+.idea/
+*.iml
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+*.swp
+*~
+
+# Logs y capturas
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firmas y claves (nunca subas estos archivos)
+*.jks
+*.keystore
+keystore.properties
