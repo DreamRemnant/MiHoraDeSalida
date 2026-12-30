@@ -19,3 +19,11 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 }
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.outputs.each { output ->
+            output.outputFileName.set("MiHoraDeSalida.apk")
+        }
+    }
+}
