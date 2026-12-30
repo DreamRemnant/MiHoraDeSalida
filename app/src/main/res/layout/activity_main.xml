@@ -45,7 +45,7 @@
                 android:id="@+id/btnCancel"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                andorid:layout_marginEnd="8dp"
+                android:layout_marginEnd="8dp"
                 android:layout_weight="1"
                 android:backgroundTint="@color/cancel_bg"
                 android:text="CANCELAR"
@@ -57,7 +57,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="8dp"
                 android:layout_weight="1"
-                android:backgroundTring="@color/ok_bg"
+                android:backgroundTint="@color/ok_bg"
                 android:text="OK"
                 android:textColor="@color/button_text" />
         </LinearLayout>
