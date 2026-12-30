@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="popup_bg">#E6FFFFFF</color>
+    <color name="popup_text">#000000</color>
+    <color name="divider">#66000000</color>
+    <color name="cancel_bg">#BDBDBD</color>
+    <color name="ok_bg">#64B5F6</color>
+    <color name="button_text">#000000</color>
+</resources>
